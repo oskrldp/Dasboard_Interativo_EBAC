@@ -42,6 +42,7 @@ opcoes_temporada = sorted(df["Temporada_Grupo"].dropna().unique())
 
 # Cria o aplicativo Dash.
 app = Dash(__name__)
+server = app.server
 app.title = "Painel de E-commerce"
 
 # Formata valores numéricos no padrão brasileiro: ponto para milhares e vírgula decimal.
